@@ -11,6 +11,7 @@ public class Main {
         boolean k = (d != a);
 
 
+
         System.out.println (c);
         System.out.println((a+p) > (f%a));
         System.out.println( k );
